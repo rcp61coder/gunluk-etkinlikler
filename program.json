@@ -1,8 +1,9 @@
 {
 "surum":1,
-"guncelleme":"2026-12-23T07:20:37.662Z",
+"guncelleme":"2026-12-23T09:32:19.000Z",
 "not":"Bilgiler 21–23 Aralık 2026’da yayımlanan programlardan alındı.",
 "gunler":["2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27"],
+"menu":{"gun":"","y":[],"kcal":0,"fiyat":"İstanbulkart ile 90 TL, banka kartıyla 100 TL","l":"https://tesislerimiz.ibb.istanbul/kentlokantalari","x":"https://x.com/ibbKentLokanta"},
 "etkinlik":[
 {"id":"baba","c":"tiyatro","y":"anadolu","n":"Baba","v":"Caddebostan Kültür Merkezi, Büyük Salon","t":["20:30"],"k":["git"],"g":["baba"],"p":"2.500 TL’den","a":"Haluk Bilginer, hafızası yavaş yavaş silinen bir babayı oynuyor. Kızıyla arasındaki bağ, anılar bulanıklaştıkça değişiyor. Oyun Atölyesi yapımı.","l":"https://ckm.kadikoy.bel.tr/Etkinlik/Detay/baba-19","gun":"2026-12-23"},
 {"id":"kahvalti","c":"tiyatro","y":"anadolu","n":"Kahvaltıya Kalsana","v":"Müze Gazhane, Prof. Dr. Sevda Şener Sahnesi","t":["15:00"],"d":110,"k":["git"],"g":["kahvalti"],"p":"Bilet satışta","a":"Kuralcı memur Nurettin ile beklenmedik biçimde anne olan Burcu’nun yolu kesişiyor. Üç kişilik, iki perdelik güldürü. 16 yaş ve üzeri.","nt":"20:00 seansı tükendi, 15:00 için 21 Aralık’ta bilet vardı.","l":"https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana","gun":"2026-12-23"},

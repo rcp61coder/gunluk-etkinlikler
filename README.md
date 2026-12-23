@@ -36,3 +36,7 @@
 ## Fotoğraflar
 
 Yalnız serbest lisanslı fotoğraf (CC BY 2.0, Open Images), 560x700 JPEG. Fotoğrafçı ve kaynak `foto` alanına yazılır. Afiş, logo ya da etkinliğin sanatçısı sanılabilecek yüz kullanma. Var olan fotoğrafı silme.
+
+## Kent Lokantası menüsü
+
+`menu` alanı: `gun` (menünün tarihi), `y` (yemekler, dizi), `kcal`, `fiyat`, `l` (resmî tesis sayfası), `x` (resmî X hesabı). Menü yalnız tarihi açıkça yazan bir kaynaktan alınır. Bulunamazsa `gun` ve `y` değişmez; uygulama tarihi bugün olmayan menüyü göstermez. Yazarken `guncelleme` de ilerletilir.

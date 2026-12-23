@@ -23,7 +23,8 @@ for (const [f, [ad, l]] of Object.entries(p.foto)) { if (!/^[a-z0-9]+$/.test(f) 
 for (const g of p.gunler) { if (!p.one[g]?.length) hata(`one ${g} boş`); if (!p.etkinlik.some(e => e.gun === g)) hata(`${g} boş`); }
 for (const [g, l] of Object.entries(p.one)) for (const [i, s] of l) if (by[i]?.gun !== g || !s) hata(`one ${g} ${i}`);
 for (const z of p.hazir) { if (new Set(z.e.map(x => by[x[0]]?.gun)).size !== 1) hata(`hazir ${z.n}: gün`); for (const [i, t, m] of z.e) if (!by[i]?.t.includes(t) || !by[i].k.includes(m)) hata(`hazir ${z.n} ${i}`); }
-if (process.argv[2]) { // Gelecekteki etkinlik sessizce kaybolmasın; iptalse bilerek --sil=id ver
+const m = p.menu; if (m) { if (m.gun && !GUN.test(m.gun)) hata('menu gun'); if (!Array.isArray(m.y) || m.y.some(x => typeof x !== 'string' || /[<>]/.test(x)) || (m.gun && m.y.length < 3)) hata('menu y'); for (const u of [m.l, m.x]) if (!/^https:\/\//.test(u)) hata('menu l, x'); }
+if (process.argv[2] && process.argv[2] !== '-') { // Gelecekteki etkinlik sessizce kaybolmasın; iptalse bilerek --sil=id ver
   const izin = process.argv.slice(3).filter(a => a.startsWith('--sil=')).flatMap(a => a.slice(6).split(','));
   for (const e of JSON.parse(readFileSync(process.argv[2], 'utf8')).etkinlik) if (e.gun >= new Date(Date.now() + 108e5).toISOString().slice(0, 10) && !by[e.id] && !izin.includes(e.id)) hata(`${e.id} (${e.gun}) silinmiş`);
 }
