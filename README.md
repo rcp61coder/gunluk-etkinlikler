@@ -8,6 +8,7 @@
 2. **Araştır:** Her gün için yeni etkinlik ara, var olanların saatini ve iptalini kontrol et. Önce İstanbul Anadolu yakası, sonra Avrupa yakasının öne çıkanları.
    - Konser, sahne: konserbilet.com/takvim, kadikoy.com/etkinlikler, sehirtiyatrolari.ibb.istanbul/takvim, biletinial.com
    - Sinema: sinemalar.com salon sayfaları. Futbol, basketbol, motor sporları: sporekrani.com gün ve branş sayfaları
+   - Futbolda yalnız Türkiye'ye bakma: Premier Lig, La Liga, Serie A, Bundesliga, Ligue 1, Avrupa kupaları (Şampiyonlar Ligi, Avrupa Ligi, Konferans Ligi) ve Suudi Arabistan gibi ilgi çeken lig ve kupalar da girsin. Önümüzdeki 7 günün sporekrani.com sayfasını tek tek aç; Türkiye'de yayını olan bu maçların hepsini ekle. Lig arasındaysa dönüş haftasını kaçırma
    - Formula 1, MotoGP, WRC, Dakar: resmî takvimler. Yarış haftasında antrenman, sıralama ve yarışı ayrı kayıt yap
    - Dizi ve platform: o gün yayına girenler. Film: her gün en az iki yeni öneri, öncekileri tekrarlama
    - Aklına gelen yeni türler: sergi, atölye, pazar, festival, koşu, gökyüzü olayı, ücretsiz etkinlik
